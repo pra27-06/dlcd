@@ -1,0 +1,153 @@
+import { SourcePaper, UnitInfo } from '../types';
+
+export const UNITS: UnitInfo[] = [
+  {
+    unit: 1,
+    shortTitle: 'Unit I',
+    fullTitle: 'Boolean Algebra & Combinational Logic',
+    targetHours: '3.0 hrs',
+    examWeight: '15–20 marks',
+    strategyLine: 'K-Map, Quine-McCluskey aur 8:1 MUX pakke karke jao — yaha se seedhe full marks milte hain.',
+  },
+  {
+    unit: 2,
+    shortTitle: 'Unit II',
+    fullTitle: 'Sequential Circuits, PLA & Memory',
+    targetHours: '3.0 hrs',
+    examWeight: '15–20 marks',
+    strategyLine: 'Master-Slave JK, FF conversion, Mod-N counter aur Ring/Johnson har saal repeat hota hai.',
+  },
+  {
+    unit: 3,
+    shortTitle: 'Unit III',
+    fullTitle: 'Basic Computer Organization & CPU',
+    targetHours: '2.0 hrs',
+    examWeight: '12–15 marks',
+    strategyLine: 'Hardwired vs Microprogrammed, Instruction Cycle flowchart, Addressing Modes aur RISC vs CISC.',
+  },
+  {
+    unit: 4,
+    shortTitle: 'Unit IV',
+    fullTitle: 'Computer Arithmetic, I/O & Memory',
+    targetHours: '2.0 hrs',
+    examWeight: '12–15 marks',
+    strategyLine: 'DMA vs Interrupt I/O, Cache Mapping numerical, Virtual Memory aur Associative Memory (CAM).',
+  },
+];
+
+export const SOURCE_PAPERS: SourcePaper[] = [
+  {
+    key: 'dec-2025',
+    title: 'End Term Dec 2025 – Jan 2026',
+    examType: 'End Term',
+    maxMarks: 60,
+    duration: '3 Hours',
+    pattern: 'Q1 compulsory (4×5=20M) + 1Q from each unit (4×10=40M)',
+    fileName: 'Dlcd_dec_Endsem_2025.pdf',
+    filePath: '/assets/aistudio/Dlcd_dec_Endsem_2025__4__3783af96.pdf',
+  },
+  {
+    key: 'dec-2024',
+    title: 'End Term Dec 2024',
+    examType: 'End Term',
+    maxMarks: 60,
+    duration: '3 Hours',
+    pattern: 'Q1 compulsory (20M) + 1Q from each unit (4×10=40M)',
+    fileName: 'DLCD_End_term_December_2024.pdf',
+    filePath: '/assets/aistudio/DLCD_End_term_December_2024__2__d76a155a.pdf',
+  },
+  {
+    key: 'jan-2024',
+    title: 'End Term Jan 2024',
+    examType: 'End Term',
+    maxMarks: 75,
+    duration: '3 Hours',
+    pattern: 'Q1 compulsory (3×5=15M) + 1Q from each unit (4×15=60M)',
+    fileName: 'DLCD_End_Term_2024.pdf',
+    filePath: '/assets/aistudio/DLCD_End_Term_2024__1__c47f79b7.pdf',
+  },
+  {
+    key: 'jan-2023',
+    title: 'End Term Jan 2023 (Solved)',
+    examType: 'End Term',
+    maxMarks: 75,
+    duration: '3 Hours',
+    pattern: 'Q1 compulsory (3×5=15M) + 1Q from each unit (4×15=60M)',
+    fileName: 'mid_end_term_jan_2023_solved.pdf',
+    filePath: '/assets/aistudio/mid___end_term_jan_2023_-_solved__1__e5e9f4ab.pdf',
+  },
+  {
+    key: 'oct-2026-mid',
+    title: 'Mid Term Oct 2026',
+    examType: 'Mid Term',
+    maxMarks: 30,
+    duration: '1.5 Hours',
+    pattern: 'Q1 compulsory (5×2=10M) + any 2 questions (2×10=20M)',
+    fileName: 'DLCD_Mid_Sem_Exam_3rd_sem_Oct_2026.pdf',
+    filePath: '/assets/aistudio/DLCD_Mid_Sem_Exam_3rd_sem_Oct_2026_43946cf6.pdf',
+  },
+  {
+    key: 'sept-2025-mid',
+    title: 'Mid Term Sept 2025',
+    examType: 'Mid Term',
+    maxMarks: 30,
+    duration: '1.5 Hours',
+    pattern: 'Q1 compulsory (10M) + any 2 questions (2×10=20M)',
+    fileName: 'MID_SEM_2025_DLCD.pdf',
+    filePath: '/assets/aistudio/MID_SEM_2025_DLCD_09dbe2ff.pdf',
+  },
+  {
+    key: 'jan-2023-mid',
+    title: 'Mid Term Jan 2023 (Solved)',
+    examType: 'Mid Term',
+    maxMarks: 30,
+    duration: '1.5 Hours',
+    pattern: 'Q1 compulsory (5×2=10M) + any 2 questions (2×10=20M)',
+    fileName: 'mid_end_term_jan_2023_solved.pdf',
+    filePath: '/assets/aistudio/mid___end_term_jan_2023_-_solved__1__e5e9f4ab.pdf',
+  },
+];
+
+export const ONE_DAY_SCHEDULE = [
+  {
+    slot: 'Slot 1 · 9:00 AM – 12:00 PM',
+    unit: 1 as const,
+    focus: 'Unit I: Codes, Boolean, K-Map, QMC, 8:1 MUX, Subtractor & Comparator',
+    goal: 'Labs mein 2 QMC aur 2 MUX questions haath se solve karo.',
+  },
+  {
+    slot: 'Slot 2 · 12:30 PM – 3:30 PM',
+    unit: 2 as const,
+    focus: 'Unit II: Flip-Flops, Master-Slave JK, Conversions, Mod-N Counter, Ring/Johnson & PLA/PAL',
+    goal: 'Mod-5/9/10 table aur SISO timing diagram ek baar copy pe banao.',
+  },
+  {
+    slot: 'Slot 3 · 4:00 PM – 6:00 PM',
+    unit: 3 as const,
+    focus: 'Unit III: Hardwired vs Microprogrammed, Instruction Cycle, Addressing Modes & RISC/CISC',
+    goal: 'ICC flowchart aur Microprogrammed CU block diagram rat lo.',
+  },
+  {
+    slot: 'Slot 4 · 6:30 PM – 8:30 PM',
+    unit: 4 as const,
+    focus: 'Unit IV: DMA, Interrupts, IOP, Cache Mapping, Virtual Memory & CAM',
+    goal: 'Cache bit split calculator (Direct/2-way/4-way) confirm karo.',
+  },
+  {
+    slot: 'Slot 5 · 9:00 PM – 10:30 PM',
+    unit: null,
+    focus: 'PYQ Vault Rapid Revision (Practice Mode ON)',
+    goal: 'Dec 2025 + Dec 2024 ke saare Q1 aur long questions bina answer dekhe check karo.',
+  },
+];
+
+export const REPEAT_HOTLIST = [
+  { topic: 'Master-Slave JK FF & Race Around', unit: 2 as const, count: '6/7 papers', avg: '4–7 marks' },
+  { topic: 'Quine-McCluskey (Tabular Method)', unit: 1 as const, count: '3/4 end terms', avg: '6–8 marks' },
+  { topic: 'Function using 8:1 / 4:1 MUX', unit: 1 as const, count: '6/7 papers', avg: '5–8 marks' },
+  { topic: 'Hardwired vs Microprogrammed CU', unit: 3 as const, count: '4/4 end terms', avg: '5–10 marks' },
+  { topic: 'DMA & Interrupt-Initiated I/O', unit: 4 as const, count: '4/4 end terms', avg: '5–8 marks' },
+  { topic: 'Mod-N Synchronous Counter (5/9/10)', unit: 2 as const, count: '4/4 end terms', avg: '5–10 marks' },
+  { topic: 'Cache Mapping (Direct/Set-Assoc/Full)', unit: 4 as const, count: '3/4 end terms', avg: '5–8 marks' },
+  { topic: 'Instruction Cycle Flowchart', unit: 3 as const, count: '3/4 end terms', avg: '5–7 marks' },
+];

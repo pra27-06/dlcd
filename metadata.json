@@ -1,0 +1,6 @@
+{
+  "name": "DLCD 1-Day Crashpad",
+  "description": "ECC-207 Digital Logic and Computer Design 1-day exam crash course in easy Hinglish with all 4 units, PYQ markschemes, interactive logic labs, and circuit diagrams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
